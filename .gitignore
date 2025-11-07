@@ -1,0 +1,38 @@
+# OneDrive関連
+.obsidian/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 一時ファイル
+*.tmp
+*.temp
+*~
+~$*
+
+# システムファイル
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# エディタ関連
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python関連（必要に応じて調整）
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# その他
+*.log
+*.bak
+
+
